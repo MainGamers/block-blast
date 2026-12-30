@@ -1,0 +1,299 @@
+{
+  "common": {
+    "appName": "Main Gamers",
+    "loading": "Carregando…",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "like": "Curtir",
+    "save": "Salvar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "search": "Buscar",
+    "clear": "Limpar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "more": "Mais",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "reset": "Redefinir",
+    "viewAll": "Ver tudo",
+    "readMore": "Ler mais",
+    "all": "Tudo",
+    "excellent": "Excelente",
+    "veryGood": "Muito bom",
+    "good": "Bom",
+    "average": "Regular",
+    "sortBy": "Ordenar por",
+    "newest": "Mais recentes",
+    "highestScore": "Melhor avaliados",
+    "mostLiked": "Mais curtidos",
+    "mostHelpful": "Mais úteis",
+    "loadMore": "Carregar mais",
+    "reviews": "Avaliações",
+    "category": "Categoria",
+    "platform": "Plataforma",
+    "timeRange": "Período",
+    "language": "Idioma",
+    "yes": "Sim",
+    "no": "Não",
+    "retry": "Tentar de novo",
+    "reload": "Recarregar",
+    "searching": "Buscando...",
+    "loadFailed": "Falha ao carregar",
+    "player": "Jogador",
+    "gridView": "Visualização em grade",
+    "listView": "Visualização em lista",
+    "backToHome": "Voltar ao início",
+    "backToTop": "Voltar ao topo",
+    "none": "Nenhum",
+    "rank": "Posição",
+    "user": "Usuário",
+    "level": "Nível",
+    "experience": "EXP",
+    "games": "Jogos",
+    "registered": "Entrou em",
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Próximo",
+      "pageOf": "Página {current} de {total}",
+      "showing": "Mostrando {start}–{end} de {total}",
+      "perPage": "Por página:",
+      "first": "Primeira",
+      "last": "Última",
+      "jumpTo": "Ir para:",
+      "pageNumber": "Página",
+      "go": "Ir"
+    },
+    "rating": {
+      "superFun": "Super divertido",
+      "fun": "Divertido",
+      "average": "Regular",
+      "notFun": "Pouco divertido",
+      "none": "Sem avaliações"
+    },
+    "ratingShort": {
+      "superFun": "Top",
+      "fun": "Legal",
+      "average": "Média",
+      "notFun": "Ruim",
+      "none": "N/D"
+    },
+    "options": "Opções",
+    "close": "Fechar",
+    "playtime": {
+      "minutesOnly": "{minutes} min",
+      "hoursOnly": "{hours} h",
+      "hoursAndMinutes": "{hours} h {minutes} min"
+    },
+    "toast": {
+      "networkErrorTitle": "Falha na conexão de rede",
+      "networkErrorMessage": "Verifique sua conexão e tente de novo",
+      "permissionErrorTitle": "Permissões insuficientes",
+      "permissionErrorDefaultMessage": "Você não tem permissão para realizar esta ação",
+      "validationErrorTitle": "Falha na validação",
+      "operationSuccess": "{operation} concluído com sucesso",
+      "operationError": "{operation} falhou"
+    },
+    "evaluates": "avaliações",
+    "views": "visitas",
+    "favorites": "seguidos",
+    "unknownDeveloper": "Desenvolvedor desconhecido",
+    "errors": {
+      "tooFrequent": "Muito frequente, tente novamente mais tarde.",
+      "timeout": "Tempo esgotado, tente novamente mais tarde.",
+      "network": "Erro de rede, tente novamente mais tarde."
+    },
+    "draftRestored": "Rascunho não publicado restaurado"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "Jogar - MainGamers MGs",
+      "listDescription": "Jogue minijogos direto no navegador no MGs."
+    },
+    "nav": {
+      "breadcrumb": "Jogar",
+      "backToList": "Todos os minijogos"
+    },
+    "list": {
+      "empty": "Ainda não há jogos disponíveis. Volte em breve.",
+      "playNow": "Jogar agora",
+      "playCount": "{count} partidas",
+      "modeSingle": "Um jogador",
+      "modeMultiplayer": "Multijogador",
+      "modeBoth": "Solo ou online"
+    },
+    "detail": {
+      "commentsTitle": "Comentários e feedback",
+      "commentsHint": "Compartilhe dicas, avaliações ou sugestões. Máximo de 300 caracteres por comentário.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "Escreva seu comentário…",
+      "submitComment": "Publicar comentário",
+      "loginToComment": "Entre para deixar um comentário",
+      "noComments": "Ainda não há comentários. Seja o primeiro!",
+      "reply": "Responder",
+      "submitReply": "Publicar resposta",
+      "replyPlaceholder": "Escreva uma resposta…"
+    },
+    "multiplayer": {
+      "online": "Online",
+      "exitOnline": "Sair da sessão online",
+      "roomId": "ID da sala"
+    },
+    "lobby": {
+      "title": "Partida online",
+      "subtitle": "{current} / {max} jogadores na sala",
+      "defaultPlayerName": "Jogador",
+      "createRoom": "Criar sala",
+      "createHint": "Crie uma sala e convide amigos (até {max} jogadores).",
+      "joinRoom": "Entrar na sala",
+      "orJoin": "ou",
+      "roomIdPlaceholder": "Informe o ID da sala",
+      "copyLink": "Copiar link",
+      "copyRoomId": "Copiar ID da sala",
+      "linkCopied": "Copiado",
+      "roomIdCopied": "Copiado",
+      "shareKeepAliveHint": "Trocar de app para compartilhar é ok — as salas de espera ficam abertas por cerca de 10 minutos.",
+      "reconnecting": "Conexão perdida, reconectando…",
+      "connecting": "Sala criada, entrando…",
+      "playerOffline": "ausente",
+      "emptySlot": "Aguardando…",
+      "you": "você",
+      "startGame": "Começar jogo",
+      "hostCanStart": "Todos prontos. Você pode começar.",
+      "waitHostStart": "Aguardando o anfitrião começar…",
+      "needMorePlayers": "Aguardando jogadores ({current} / {max})",
+      "leaveRoom": "Sair da sala",
+      "errors": {
+        "createFailed": "Falha ao criar a sala",
+        "joinFailed": "Falha ao entrar na sala",
+        "roomNotFound": "Sala não encontrada",
+        "roomFull": "A sala está cheia",
+        "copyFailed": "Falha ao copiar"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "Jogar em tela cheia",
+      "exitFullscreen": "Sair da tela cheia",
+      "fullscreenLabel": "Jogo em tela cheia"
+    },
+    "errors": {
+      "loadFailed": "Falha ao carregar os jogos",
+      "gameNotFound": "Jogo não encontrado",
+      "commentFailed": "Falha ao publicar o comentário"
+    },
+    "hud": {
+      "score": "Pontos",
+      "best": "Recorde",
+      "length": "Tamanho",
+      "time": "Tempo",
+      "mines": "Minas",
+      "lines": "Limpas"
+    },
+    "player": {
+      "you": "Você",
+      "toMove": "Na vez"
+    },
+    "result": {
+      "win": "Você venceu!",
+      "lose": "Você perdeu"
+    },
+    "undo": {
+      "label": "Desfazer",
+      "title": "Desfazer sua última jogada",
+      "unavailable": "Você pode desfazer depois da sua jogada, antes de o adversário jogar",
+      "revealBlocked": "Esta jogada revelou uma peça oculta e não pode ser desfeita",
+      "selfNotice": "Você desfez uma jogada",
+      "opponentNotice": "O adversário desfez uma jogada",
+      "rejected": "O adversário já jogou, então a jogada não foi desfeita"
+    },
+    "firstMove": {
+      "label": "Primeira jogada",
+      "random": "Aleatório",
+      "self": "Eu primeiro",
+      "opponent": "Adversário primeiro",
+      "hint": {
+        "random": "Quem começa é sorteado no início da partida",
+        "self": "Você começa ({side})",
+        "opponent": "O adversário começa ({side})",
+        "swapped": "Ordem invertida em relação à partida anterior"
+      }
+    },
+    "leaderboard": {
+      "title": "Ranking",
+      "metricScore": "Melhor pontuação",
+      "metricTime": "Mais rápido",
+      "metricPlays": "Partidas",
+      "empty": "Ninguém no ranking ainda.",
+      "loading": "Carregando o ranking…",
+      "loadFailed": "Não foi possível carregar o ranking.",
+      "you": "Você",
+      "notListed": "Seu resultado foi salvo, mas não entra no ranking público.",
+      "noRecord": "Termine uma partida para aparecer aqui.",
+      "guestHint": "Entre para salvar seus resultados.",
+      "myRank": "Minha posição",
+      "timeValue": "{seconds} s",
+      "playValue": "{count}",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "Sair do jogo",
+      "exitConfirmTitle": "Sair do jogo?",
+      "exitConfirmMessage": "A partida ainda está em andamento. Ao sair, você deixa a sala e o adversário não poderá continuar.",
+      "info": "Como jogar",
+      "record": "Partida",
+      "collapseRail": "Recolher",
+      "expandRail": "Abrir o ranking"
+    }
+  },
+  "blockBlast": {
+    "seo": {
+      "title": "Block Blast (offline) - MainGamers MGs",
+      "description": "Puzzle de blocos 9×9 com arrastar e soltar. Encaixe formas aleatórias no tabuleiro; linhas e colunas completas somem de uma vez, inclusive combos de várias linhas."
+    },
+    "subtitle": "Puzzle casual · Block Blast",
+    "heading": "Encaixe poliminós em uma grade 9×9 — limpe linhas, colunas ou as duas",
+    "score": "P{score}",
+    "highScore": "R{score}",
+    "linesCleared": "{count} limpezas",
+    "start": "Começar",
+    "playAgain": "Jogar de novo",
+    "gameOver": "Sem jogadas",
+    "finalScore": "Pontuação desta rodada: {score}",
+    "newHighScore": "Novo recorde!",
+    "boardAriaLabel": "Tabuleiro de Block Blast",
+    "handAriaLabel": "Peças para encaixar",
+    "pieceAriaLabel": "Peça {index}",
+    "hint": {
+      "startDetail": "Arraste as peças de baixo para o tabuleiro; um novo conjunto aparece depois que as três forem usadas"
+    },
+    "sections": {
+      "rules": "Regras",
+      "tips": "Controles"
+    },
+    "rules": {
+      "base": [
+        "Jogue em uma grade 9×9 com três formas aleatórias por vez.",
+        "Arraste uma forma para células vazias; ela não pode sobrepor blocos nem sair dos limites.",
+        "Limpe linhas cheias, colunas cheias ou qualquer subquadrado 3×3 preenchido; várias limpezas podem combinar.",
+        "Depois de encaixar as três, você recebe um novo conjunto; a rodada acaba quando nada mais cabe."
+      ]
+    },
+    "tips": {
+      "items": [
+        "Arraste da bandeja; no tabuleiro a peça encaixa no ponto válido mais próximo.",
+        "Limpe linhas, colunas e quadrados 3×3 juntos para o bônus de combo.",
+        "Ao arrastar, a posição é pré-visualizada e as linhas, colunas ou áreas 3×3 prestes a sumir brilham na cor da peça; peças sem espaço ficam cinza."
+      ]
+    },
+    "praise": {
+      "good": "Boa!",
+      "great": "Ótimo!",
+      "excellent": "Excelente!",
+      "unbelievable": "Inacreditável!"
+    }
+  }
+}

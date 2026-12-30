@@ -1,0 +1,30 @@
+{
+  "name": "mgs-block-blast",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node sdk/pack.mjs",
+    "dev": "vite",
+    "test": "tsx --test tests/block-blast-game.test.ts"
+  },
+  "dependencies": {
+    "vue": "^3.5.34",
+    "vue-i18n": "^11.4.4",
+    "@heroicons/vue": "^2.2.0",
+    "@mgs/game-sdk": "file:./sdk"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^7.3.3",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.21.0"
+  },
+  "description": "把每组 3 个方块拖入 9×9 棋盘。填满整行、整列或任意一个 3×3 分区即可消除。剩余方块都无处可放时，本局结束。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MainGamers/block-blast.git"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

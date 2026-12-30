@@ -1,0 +1,299 @@
+{
+  "common": {
+    "appName": "主流玩家MGs",
+    "loading": "載入中…",
+    "error": "錯誤",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "確認",
+    "like": "讚",
+    "save": "儲存",
+    "edit": "編輯",
+    "delete": "刪除",
+    "search": "搜尋",
+    "clear": "清除",
+    "filter": "篩選",
+    "sort": "排序",
+    "more": "更多",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "submit": "提交",
+    "reset": "重設",
+    "viewAll": "檢視全部",
+    "readMore": "閱讀更多",
+    "all": "全部",
+    "excellent": "優秀",
+    "veryGood": "很好",
+    "good": "良好",
+    "average": "一般",
+    "sortBy": "排序方式",
+    "newest": "最新",
+    "highestScore": "最高評分",
+    "mostLiked": "最多點讚",
+    "mostHelpful": "最有幫助",
+    "loadMore": "載入更多",
+    "reviews": "評價",
+    "category": "分類",
+    "platform": "平臺",
+    "timeRange": "時間範圍",
+    "language": "語言",
+    "yes": "是",
+    "no": "否",
+    "retry": "重試",
+    "reload": "重新載入",
+    "searching": "搜尋中...",
+    "loadFailed": "載入失敗",
+    "player": "玩家",
+    "gridView": "網格檢視",
+    "listView": "列表檢視",
+    "backToHome": "返回首頁",
+    "backToTop": "回到頂部",
+    "none": "無",
+    "rank": "排名",
+    "user": "使用者",
+    "level": "等級",
+    "experience": "經驗",
+    "games": "遊戲",
+    "registered": "註冊時間",
+    "pagination": {
+      "previous": "上一頁",
+      "next": "下一頁",
+      "pageOf": "第 {current} 頁，共 {total} 頁",
+      "showing": "顯示第 {start} - {end} 條，共 {total} 條記錄",
+      "perPage": "每頁顯示：",
+      "first": "首頁",
+      "last": "末頁",
+      "jumpTo": "前往：",
+      "pageNumber": "頁碼",
+      "go": "前往"
+    },
+    "rating": {
+      "superFun": "超好玩",
+      "fun": "好玩",
+      "average": "一般",
+      "notFun": "不好玩",
+      "none": "暫無評價"
+    },
+    "ratingShort": {
+      "superFun": "超棒",
+      "fun": "好玩",
+      "average": "一般",
+      "notFun": "一般",
+      "none": "無"
+    },
+    "options": "選項",
+    "close": "關閉",
+    "playtime": {
+      "minutesOnly": "{minutes}分鐘",
+      "hoursOnly": "{hours}小時",
+      "hoursAndMinutes": "{hours}小時{minutes}分鐘"
+    },
+    "toast": {
+      "networkErrorTitle": "網路連線失敗",
+      "networkErrorMessage": "請檢查您的網路連線並重試",
+      "permissionErrorTitle": "權限不足",
+      "permissionErrorDefaultMessage": "您沒有執行此操作的權限",
+      "validationErrorTitle": "輸入驗證失敗",
+      "operationSuccess": "{operation}成功",
+      "operationError": "{operation}失敗"
+    },
+    "evaluates": "評價",
+    "views": "瀏覽",
+    "favorites": "關注",
+    "unknownDeveloper": "未知開發商",
+    "errors": {
+      "tooFrequent": "操作太頻繁了，請稍後再試",
+      "timeout": "請求逾時，請稍後再試",
+      "network": "網路異常，請稍後再試"
+    },
+    "draftRestored": "已恢復上次未發布的內容"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "玩遊戲 - 主流玩家 MGs",
+      "listDescription": "在 MGs 站內直接遊玩瀏覽器小遊戲。"
+    },
+    "nav": {
+      "breadcrumb": "玩遊戲",
+      "backToList": "全部小遊戲"
+    },
+    "list": {
+      "empty": "暫無可用遊戲，敬請期待。",
+      "playNow": "開始遊玩",
+      "playCount": "{count} 次",
+      "modeSingle": "單機",
+      "modeMultiplayer": "聯機",
+      "modeBoth": "單機/聯機"
+    },
+    "detail": {
+      "commentsTitle": "留言與反饋",
+      "commentsHint": "歡迎分享心得、評價或改進建議。每條留言最多 100 字。",
+      "commentCounter": "{current} / {max} 字",
+      "commentPlaceholder": "寫下你的留言…",
+      "submitComment": "發表留言",
+      "loginToComment": "登入後即可留言",
+      "noComments": "還沒有留言，來搶沙發吧。",
+      "reply": "回覆",
+      "submitReply": "發表回覆",
+      "replyPlaceholder": "寫下回復…"
+    },
+    "multiplayer": {
+      "online": "聯機中",
+      "exitOnline": "退出聯機",
+      "roomId": "房間號"
+    },
+    "lobby": {
+      "title": "聯機對戰",
+      "subtitle": "已加入 {current} / {max} 人",
+      "defaultPlayerName": "玩家",
+      "createRoom": "建立房間",
+      "createHint": "建立房間並邀請好友，最多 {max} 人。",
+      "joinRoom": "加入房間",
+      "orJoin": "或",
+      "roomIdPlaceholder": "輸入房間號",
+      "copyLink": "複製連結",
+      "copyRoomId": "複製房間號",
+      "linkCopied": "已複製",
+      "roomIdCopied": "已複製",
+      "shareKeepAliveHint": "分享時切到其他 App 也沒關係，等待中的房間約保留 10 分鐘。",
+      "reconnecting": "連線中斷，正在重連…",
+      "connecting": "房間已建立，正在進入…",
+      "playerOffline": "暫時離開",
+      "emptySlot": "等待加入…",
+      "you": "你",
+      "startGame": "開始遊戲",
+      "hostCanStart": "人數已夠，可以開始遊戲。",
+      "waitHostStart": "等待房主開始遊戲…",
+      "needMorePlayers": "等待玩家加入（{current} / {max}）",
+      "leaveRoom": "離開房間",
+      "errors": {
+        "createFailed": "建立房間失敗",
+        "joinFailed": "加入房間失敗",
+        "roomNotFound": "房間不存在",
+        "roomFull": "房間已滿",
+        "copyFailed": "複製失敗"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "全屏遊玩",
+      "exitFullscreen": "退出全屏",
+      "fullscreenLabel": "遊戲全屏"
+    },
+    "errors": {
+      "loadFailed": "載入遊戲列表失敗",
+      "gameNotFound": "遊戲不存在",
+      "commentFailed": "發表留言失敗"
+    },
+    "hud": {
+      "score": "得分",
+      "best": "最佳",
+      "length": "長度",
+      "time": "用時",
+      "mines": "雷數",
+      "lines": "消除"
+    },
+    "player": {
+      "you": "你",
+      "toMove": "行棋中"
+    },
+    "result": {
+      "win": "你贏了！",
+      "lose": "你輸了"
+    },
+    "undo": {
+      "label": "悔棋",
+      "title": "撤回你剛走的一步",
+      "unavailable": "落子後、對方行棋前可以悔棋",
+      "revealBlocked": "這一步翻開了暗子，不能悔棋",
+      "selfNotice": "你悔了一步棋",
+      "opponentNotice": "對方悔了一步棋",
+      "rejected": "對方已落子，悔棋未生效"
+    },
+    "firstMove": {
+      "label": "先手",
+      "random": "隨機",
+      "self": "我先手",
+      "opponent": "對方先手",
+      "hint": {
+        "random": "開局時隨機決定誰先手",
+        "self": "你先手（{side}）",
+        "opponent": "對方先手（{side}）",
+        "swapped": "已與上局交換先後手"
+      }
+    },
+    "leaderboard": {
+      "title": "排行榜",
+      "metricScore": "最高分",
+      "metricTime": "最快通關",
+      "metricPlays": "遊玩次數",
+      "empty": "還沒有人上榜。",
+      "loading": "正在載入排行榜…",
+      "loadFailed": "排行榜載入失敗。",
+      "you": "你",
+      "notListed": "你的成績已保存，但沒有加入公開排行。",
+      "noRecord": "完成一局後會出現在這裡。",
+      "guestHint": "登入後才會記錄成績。",
+      "myRank": "我的排名",
+      "timeValue": "{seconds} 秒",
+      "playValue": "{count} 局",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "退出遊戲",
+      "exitConfirmTitle": "退出遊戲？",
+      "exitConfirmMessage": "對局還在進行。退出後會離開房間，對手將不能繼續這局。",
+      "info": "玩法",
+      "record": "棋譜",
+      "collapseRail": "收起",
+      "expandRail": "展開排行榜"
+    }
+  },
+  "blockBlast": {
+    "seo": {
+      "title": "方塊消除單機 - 主流玩家MGs",
+      "description": "9×9 拖拽方塊消除小遊戲。隨機給出不同形狀，拖上棋盤，橫豎滿行/滿列即可消除，支援多行多列同時消除。"
+    },
+    "subtitle": "益智休閒 · 方塊消除",
+    "heading": "9×9 棋盤拖放方塊，橫豎成行都能消，多行多列一起算分",
+    "score": "分{score}",
+    "highScore": "高{score}",
+    "linesCleared": "消除 {count} 項",
+    "start": "開始遊戲",
+    "playAgain": "再來一局",
+    "gameOver": "無路可走",
+    "finalScore": "本局得分 {score}",
+    "newHighScore": "新紀錄！",
+    "boardAriaLabel": "方塊消除遊戲棋盤",
+    "handAriaLabel": "待放置方塊",
+    "pieceAriaLabel": "方塊 {index}",
+    "hint": {
+      "startDetail": "從下方拖方塊到棋盤；三條都放完會自動補貨"
+    },
+    "sections": {
+      "rules": "遊戲規則",
+      "tips": "操作提示"
+    },
+    "rules": {
+      "base": [
+        "9×9 棋盤，每次隨機給出 3 個不同形狀的方塊。",
+        "拖拽方塊放到空格上；不能壓到已有方塊或越界。",
+        "整行、整列，或任意 3×3 小區域（共 9 塊）全部填滿時消除；可同時觸發多項。",
+        "3 個方塊都放完後補發新的一組；若剩餘方塊都無法放置，本局結束。"
+      ]
+    },
+    "tips": {
+      "items": [
+        "滑鼠或手指拖下方方塊到棋盤；移入網格後會自動吸附到最近可放位置。",
+        "儘量一次觸發多行、多列或 3×3 區域消除，combo 加分更高。",
+        "拖動時會預覽落點，即將消除的行、列和 3×3 區域會以方塊顏色高亮；無處可放的方塊會變灰。"
+      ]
+    },
+    "praise": {
+      "good": "不錯！",
+      "great": "太棒了！",
+      "excellent": "完美！",
+      "unbelievable": "難以置信！"
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "common": {
+    "appName": "メインゲーマーズ MGs",
+    "loading": "読み込み中…",
+    "error": "エラー",
+    "success": "成功",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "like": "いいね",
+    "save": "保存",
+    "edit": "編集",
+    "delete": "削除",
+    "search": "検索",
+    "clear": "クリア",
+    "filter": "絞り込み",
+    "sort": "並び替え",
+    "more": "もっと見る",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "submit": "送信",
+    "reset": "リセット",
+    "viewAll": "すべて見る",
+    "readMore": "続きを読む",
+    "all": "すべて",
+    "excellent": "最高",
+    "veryGood": "とても良い",
+    "good": "良い",
+    "average": "普通",
+    "sortBy": "並び替え",
+    "newest": "新着",
+    "highestScore": "評価が高い順",
+    "mostLiked": "いいねが多い順",
+    "mostHelpful": "参考になった順",
+    "loadMore": "さらに読み込む",
+    "reviews": "レビュー",
+    "category": "ジャンル",
+    "platform": "プラットフォーム",
+    "timeRange": "期間",
+    "language": "言語",
+    "yes": "はい",
+    "no": "いいえ",
+    "retry": "再試行",
+    "reload": "再読み込み",
+    "searching": "検索中...",
+    "loadFailed": "読み込みに失敗しました",
+    "player": "プレイヤー",
+    "gridView": "グリッド表示",
+    "listView": "リスト表示",
+    "backToHome": "ホームに戻る",
+    "backToTop": "ページトップへ",
+    "none": "なし",
+    "rank": "順位",
+    "user": "ユーザー",
+    "level": "レベル",
+    "experience": "経験値",
+    "games": "ゲーム",
+    "registered": "登録",
+    "pagination": {
+      "previous": "前のページ",
+      "next": "次のページ",
+      "pageOf": "{current} / {total} ページ",
+      "showing": "{start}–{end} 件 / 全 {total} 件",
+      "perPage": "表示件数：",
+      "first": "最初",
+      "last": "最後",
+      "jumpTo": "移動：",
+      "pageNumber": "ページ",
+      "go": "移動"
+    },
+    "rating": {
+      "superFun": "超おもしろい",
+      "fun": "おもしろい",
+      "average": "普通",
+      "notFun": "つまらない",
+      "none": "評価なし"
+    },
+    "ratingShort": {
+      "superFun": "超面白",
+      "fun": "面白",
+      "average": "普通",
+      "notFun": "微妙",
+      "none": "N/A"
+    },
+    "options": "オプション",
+    "close": "閉じる",
+    "playtime": {
+      "minutesOnly": "{minutes}分",
+      "hoursOnly": "{hours}時間",
+      "hoursAndMinutes": "{hours}時間{minutes}分"
+    },
+    "toast": {
+      "networkErrorTitle": "ネットワーク接続に失敗しました",
+      "networkErrorMessage": "接続を確認してから再試行してください",
+      "permissionErrorTitle": "権限がありません",
+      "permissionErrorDefaultMessage": "この操作を行う権限がありません",
+      "validationErrorTitle": "入力内容の検証に失敗しました",
+      "operationSuccess": "{operation}に成功しました",
+      "operationError": "{operation}に失敗しました"
+    },
+    "evaluates": "評価",
+    "views": "閲覧",
+    "favorites": "フォロー",
+    "unknownDeveloper": "開発元不明",
+    "errors": {
+      "tooFrequent": "操作が頻繁すぎます。しばらくしてから再試行してください。",
+      "timeout": "リクエストがタイムアウトしました。しばらくしてから再試行してください。",
+      "network": "ネットワークエラーです。しばらくしてから再試行してください。"
+    },
+    "draftRestored": "未公開の下書きを復元しました"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "ミニゲーム - MainGamers MGs",
+      "listDescription": "MGs サイト内でブラウザミニゲームをプレイ。"
+    },
+    "nav": {
+      "breadcrumb": "ミニゲーム",
+      "backToList": "ゲーム一覧"
+    },
+    "list": {
+      "empty": "現在プレイ可能なゲームはありません。",
+      "playNow": "プレイ",
+      "playCount": "{count} 回",
+      "modeSingle": "シングル",
+      "modeMultiplayer": "マルチ",
+      "modeBoth": "ソロ／マルチ"
+    },
+    "detail": {
+      "commentsTitle": "コメント・フィードバック",
+      "commentsHint": "感想・レビュー・提案をどうぞ。1 件あたり最大 100 字。",
+      "commentCounter": "{current} / {max} 字",
+      "commentPlaceholder": "コメントを入力…",
+      "submitComment": "投稿",
+      "loginToComment": "ログインしてコメント",
+      "noComments": "まだコメントがありません。",
+      "reply": "返信",
+      "submitReply": "返信を投稿",
+      "replyPlaceholder": "返信を入力…"
+    },
+    "multiplayer": {
+      "online": "オンライン中",
+      "exitOnline": "オンライン退出",
+      "roomId": "ルーム ID"
+    },
+    "lobby": {
+      "title": "オンライン対戦",
+      "subtitle": "{current} / {max} 人が参加",
+      "defaultPlayerName": "プレイヤー",
+      "createRoom": "ルーム作成",
+      "createHint": "ルームを作成して友達を招待（最大 {max} 人）。",
+      "joinRoom": "ルーム参加",
+      "orJoin": "または",
+      "roomIdPlaceholder": "ルーム ID を入力",
+      "copyLink": "リンクをコピー",
+      "copyRoomId": "ルームIDをコピー",
+      "linkCopied": "コピーしました",
+      "roomIdCopied": "コピーしました",
+      "shareKeepAliveHint": "共有のために他アプリへ切り替えても大丈夫です。待機中のルームは約 10 分間保持されます。",
+      "reconnecting": "接続が切れました。再接続中…",
+      "connecting": "ルームを作成しました。入室しています…",
+      "playerOffline": "一時離席",
+      "emptySlot": "参加待ち…",
+      "you": "あなた",
+      "startGame": "ゲーム開始",
+      "hostCanStart": "人数が揃いました。開始できます。",
+      "waitHostStart": "ホストの開始を待っています…",
+      "needMorePlayers": "プレイヤー待ち（{current} / {max}）",
+      "leaveRoom": "ルームを退出",
+      "errors": {
+        "createFailed": "ルーム作成に失敗",
+        "joinFailed": "参加に失敗",
+        "roomNotFound": "ルームが見つかりません",
+        "roomFull": "ルームが満員です",
+        "copyFailed": "コピーに失敗"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "全画面プレイ",
+      "exitFullscreen": "全画面を終了",
+      "fullscreenLabel": "ゲーム全画面"
+    },
+    "errors": {
+      "loadFailed": "ゲーム一覧の読み込みに失敗",
+      "gameNotFound": "ゲームが見つかりません",
+      "commentFailed": "コメント投稿に失敗"
+    },
+    "hud": {
+      "score": "スコア",
+      "best": "ベスト",
+      "length": "長さ",
+      "time": "タイム",
+      "mines": "地雷",
+      "lines": "消去"
+    },
+    "player": {
+      "you": "あなた",
+      "toMove": "手番"
+    },
+    "result": {
+      "win": "あなたの勝ち！",
+      "lose": "あなたの負け"
+    },
+    "undo": {
+      "label": "待った",
+      "title": "直前の自分の一手を取り消す",
+      "unavailable": "自分が指した後、相手が指す前なら待ったできます",
+      "revealBlocked": "この一手で伏せ駒が表になったため、待ったできません",
+      "selfNotice": "一手戻しました",
+      "opponentNotice": "相手が一手戻しました",
+      "rejected": "相手がすでに指したため、待ったは無効になりました"
+    },
+    "firstMove": {
+      "label": "先手",
+      "random": "ランダム",
+      "self": "自分が先手",
+      "opponent": "相手が先手",
+      "hint": {
+        "random": "対局開始時にランダムで先手を決めます",
+        "self": "あなたが先手（{side}）",
+        "opponent": "相手が先手（{side}）",
+        "swapped": "前局と先後を入れ替えました"
+      }
+    },
+    "leaderboard": {
+      "title": "ランキング",
+      "metricScore": "最高スコア",
+      "metricTime": "最短クリア",
+      "metricPlays": "プレイ回数",
+      "empty": "まだ誰もランクインしていません。",
+      "loading": "ランキングを読み込み中…",
+      "loadFailed": "ランキングを読み込めませんでした。",
+      "you": "あなた",
+      "notListed": "成績は保存されていますが、公開ランキングには載っていません。",
+      "noRecord": "1局終えると、ここに表示されます。",
+      "guestHint": "ログインすると成績が記録されます。",
+      "myRank": "自分の順位",
+      "timeValue": "{seconds}秒",
+      "playValue": "{count}回",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "ゲームを出る",
+      "exitConfirmTitle": "ゲームを出ますか？",
+      "exitConfirmMessage": "対局はまだ進行中です。出ると部屋を離れ、相手はこの対局を続けられません。",
+      "info": "遊び方",
+      "record": "棋譜",
+      "collapseRail": "閉じる",
+      "expandRail": "ランキングを開く"
+    }
+  },
+  "blockBlast": {
+    "seo": {
+      "title": "ブロックパズル（オフライン）- MainGamers MGs",
+      "description": "9×9 のドラッグ＆ドロップ型ブロックパズル。ランダムな形を置き、横・縦の列が揃うと消去。複数列の同時消去に対応。"
+    },
+    "subtitle": "カジュアルパズル · ブロック消去",
+    "heading": "9×9 にブロックを置き、横列・縦列を同時に消そう",
+    "score": "S{score}",
+    "highScore": "B{score}",
+    "linesCleared": "{count} 消去",
+    "start": "スタート",
+    "playAgain": "もう一度",
+    "gameOver": "置けません",
+    "finalScore": "今回のスコア {score}",
+    "newHighScore": "ハイスコア更新！",
+    "boardAriaLabel": "ブロックパズルの盤面",
+    "handAriaLabel": "配置待ちブロック",
+    "pieceAriaLabel": "ブロック {index}",
+    "hint": {
+      "startDetail": "下のブロックを盤面へドラッグ。3 つ使い切ると新しいセットが補充されます"
+    },
+    "sections": {
+      "rules": "ルール",
+      "tips": "操作"
+    },
+    "rules": {
+      "base": [
+        "9×9 の盤面に、毎回ランダムな形のブロックが 3 つ渡されます。",
+        "空マスにドラッグして配置。既存ブロックや盤外には置けません。",
+        "横一列・縦一列、または 3×3 の小区域がすべて埋まると消去。複数同時も可能。",
+        "3 つすべて置くと新しいセットが来ます。どれも置けなくなったら終了。"
+      ]
+    },
+    "tips": {
+      "items": [
+        "下のトレイからドラッグ。盤面に入ると最も近い配置可能位置に吸着します。",
+        "行・列・3×3 をまとめて消すとコンボボーナス。",
+        "ドラッグ中は置き場所がプレビューされ、消える行・列・3×3 エリアがブロックの色で光ります。置けないブロックはグレーになります。"
+      ]
+    },
+    "praise": {
+      "good": "いいね！",
+      "great": "すごい！",
+      "excellent": "エクセレント！",
+      "unbelievable": "信じられない！"
+    }
+  }
+}
